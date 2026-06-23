@@ -2,7 +2,7 @@
 
 A cinematic, 3D-animated website for a mobile repair and accessories shop, built to showcase interactive UI, WebGL, and motion design skills.
 
-Live Demo: add your deployed link here once hosted
+Live Demo: https://aj-co-3d-site.vercel.app
 Repo: https://github.com/Aravindh-coder/aj-co-3d-site
 
 ## Features
